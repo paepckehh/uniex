@@ -3,7 +3,7 @@ module paepcke.de/uniex
 go 1.27.1
 
 require (
-	github.com/gocarina/gocsv v0.0.0-20260926200228-b2c6eb8fefab
+	github.com/gocarina/gocsv v1.0.2
 	go.mongodb.org/mongo-driver v1.17.10
 )
 
